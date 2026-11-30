@@ -16,7 +16,7 @@ The browser searches only the local snapshot. Text entered in the search field s
 
 ## Expand or customize
 
-1. Change the starting member and riding in `web/config.json`. Add an exact name and riding pair to `examples` for a new permanent profile. All published pairs are searchable independently of that list.
+1. Change the starting member and riding in `web/config.json`. Add an exact name and riding pair to `examples` for a new permanent profile. To attach a published field note to a profile, add its slug, link label and URL to `profile_notes`. All published pairs are searchable independently of that list.
 2. Run `python3 scripts/refresh.py` online. It follows the official quarter index, downloads each linked summary CSV, validates its columns and cents, retains older periods that roll off the index, and stages a checked catalogue. The collector requires no key. Review the source reports if validation fails. A failed run does not publish.
 3. Run `node --test tests/*.test.mjs`, `python3 -m unittest discover -s tests -v` and `python3 scripts/build.py`. The offline build puts the app, saved profiles, results directory and canonical sitemap in `dist/`. To preview run `python3 -m http.server --directory dist`. For browser tests install `tests/browser-requirements.txt` and Chromium, then run `python3 tests/browser_smoke.py`.
 4. Push to main for the checked GitHub Pages deployment. The monthly `refresh.yml` supports manual dispatch, commits validated data and starts Pages. `web/data/status.json` reports the UTC check time, row count, quarter count and latest published quarter end. A successful check can leave the latest reporting period unchanged. The schedule guard maintains the refresh and guard allowlist.

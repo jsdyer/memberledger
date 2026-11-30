@@ -69,7 +69,13 @@ def make_pages(data, config):
             raise ValueError(f"Configured profile missing: {pair}")
         hist = histories[pair]
         desc = intro(pair, hist)
-        body = f'<p><a href="{link(pair,"../../")}">Compare any two reported quarters for {escape(pair[0])}</a></p><section class="panel"><h2>Quarterly spending history</h2>{table(hist,data["categories"])}</section>{explain()}'
+        note = config.get("profile_notes", {}).get(slug(pair))
+        reading = (
+            f'<p>Field note · <a href="{escape(note["url"], quote=True)}">{escape(note["label"])}</a></p>'
+            if note
+            else ""
+        )
+        body = f'<p><a href="{link(pair,"../../")}">Compare any two reported quarters for {escape(pair[0])}</a></p>{reading}<section class="panel"><h2>Quarterly spending history</h2>{table(hist,data["categories"])}</section>{explain()}'
         yield dict(
             slug=slug(pair),
             title=f"{pair[0]} expenses in {pair[1]}",
