@@ -1,0 +1,58 @@
+{
+  "search_title": "Canadian MP expenses by member and riding",
+  "directory_description": "Browse quarterly expense totals for a named member and constituency, with amounts in Canadian dollars and original House reports.",
+  "default": [
+    "Lena Metlege Diab",
+    "Halifax West"
+  ],
+  "examples": [
+    [
+      "Lena Metlege Diab",
+      "Halifax West"
+    ],
+    [
+      "Brendan Hanley",
+      "Yukon"
+    ],
+    [
+      "Ziad Aboultaif",
+      "Edmonton Manning"
+    ],
+    [
+      "Lori Idlout",
+      "Nunavut"
+    ],
+    [
+      "Alexandre Boulerice",
+      "Rosemont—La Petite-Patrie"
+    ],
+    [
+      "Hedy Fry",
+      "Vancouver Centre"
+    ],
+    [
+      "Yasir Naqvi",
+      "Ottawa Centre"
+    ]
+  ],
+  "related": [
+    [
+      "Civic Lookup",
+      "https://coolcode.ca/civiclookup/"
+    ],
+    [
+      "Ballot History",
+      "https://coolcode.ca/ballothistory/"
+    ]
+  ],
+  "sources": [
+    [
+      "House of Commons quarterly expenditure reports",
+      "https://www.ourcommons.ca/proactivedisclosure/en/members"
+    ],
+    [
+      "House of Commons important notices",
+      "https://www.ourcommons.ca/en/important-notices"
+    ]
+  ]
+}

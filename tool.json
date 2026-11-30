@@ -1,16 +1,47 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "memberledger",
+  "title": "Member Ledger",
+  "description": "Find quarterly House of Commons expenses by MP or constituency, compare spending categories and open the original reports.",
+  "category": "explorers",
+  "tags": [
+    "Canada",
+    "Parliament",
+    "expenses",
+    "MPs"
+  ],
+  "icon": "landmark",
+  "url": "/memberledger/",
+  "source": "https://github.com/jsdyer/memberledger",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "House of Commons quarterly Summary of Expenditures reports for members by constituency and expense category.",
+    "cadence": "Monthly",
+    "probes": [
+      {
+        "url": "https://coolcode.ca/memberledger/data/status.json",
+        "label": "House quarterly reports checked",
+        "path": [
+          "checked_at"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "member-quarter records"
+        }
+      }
+    ]
+  },
+  "result_directory": {
+    "path": "results/",
+    "title": "Canadian MP expense histories by constituency"
+  },
+  "dataset": {
+    "title": "House of Commons Members — Summary of Expenditures",
+    "section": "sources",
+    "file": "data/catalogue.json",
+    "format": "JSON"
   }
 }
