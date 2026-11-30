@@ -34,12 +34,14 @@ class Links(HTMLParser):
         classes = attrs.get("class", "").split()
         if "quarter" in classes:
             match = re.fullmatch(
-                r"/proactivedisclosure/en/members/(\d{4})/([1-4])\?summaryId=[\w-]+",
-                href,
+                r"/proactivedisclosure/en/members/(\d{4})/([1-4])",
+                urlsplit(href).path,
             )
             if not match:
                 raise ValueError(f"Unrecognized quarter address: {href}")
-            self.periods[tuple(map(int, match.groups()))] = urljoin(SOURCE, href)
+            # The optional summaryId changes across requests. The published
+            # year/quarter permalink returns the same quarter-specific CSV.
+            self.periods[tuple(map(int, match.groups()))] = urljoin(SOURCE, match[0])
         if "csv-btn" in classes and href.endswith("/csv"):
             self.csv.append(urljoin(SOURCE, href))
 
