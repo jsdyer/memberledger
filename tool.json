@@ -16,7 +16,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "House of Commons quarterly Summary of Expenditures reports for members by constituency and expense category.",
+    "detail": "House of Commons quarterly reports supply member expenses. The separate 2025 sponsored travel edition comes from the Ethics Commissioner’s annual list, published March 24, 2026.",
     "cadence": "Monthly",
     "probes": [
       {
