@@ -293,3 +293,6 @@ details > p {
     flex-basis: 100%;
   }
 }
+
+#trips td, #trips th { vertical-align: top; }
+#trips tr[hidden], #travel-control[hidden] { display: none; }

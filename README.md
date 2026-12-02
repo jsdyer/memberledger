@@ -4,6 +4,7 @@
 
 <!-- coolcode:guide -->
 Look up an MP or constituency to compare quarterly salaries, travel, hospitality and contracts. Select two quarters for the difference in each category, or expand the history to open the original House reports. The timeline keeps a member’s riding as published and lists vacant seats separately. A missing quarter means the House supplied no row for that name and riding.
+The [2025 sponsored travel table](https://coolcode.ca/memberledger/results/sponsored-travel-2025/) has a separate annual source. Search all 19 trips by member, sponsor or destination and open the original report page for each figure.
 <!-- /coolcode:guide -->
 
 ## Data and interpretation

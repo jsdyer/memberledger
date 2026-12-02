@@ -1,7 +1,7 @@
 {
   "id": "memberledger",
   "title": "Member Ledger",
-  "description": "Find quarterly House of Commons expenses by MP or constituency, compare spending categories and open the original reports.",
+  "description": "Compare quarterly House of Commons expenses by MP and riding, or look up sponsors and disclosed benefits for MPs’ 2025 travel.",
   "category": "explorers",
   "tags": [
     "Canada",

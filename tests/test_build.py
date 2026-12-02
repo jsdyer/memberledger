@@ -21,7 +21,7 @@ class LedgerTests(unittest.TestCase):
         self.assertTrue(all(p["start"] < p["end"] for p in periods))
         lookup = groups(data)
         self.assertGreater(len(lookup), len(config["examples"]))
-        self.assertEqual(build.build(), len(config["examples"]) + 2)
+        self.assertEqual(build.build(), len(config["examples"]) + 3)
         for p in config["examples"]:
             page = (ROOT / "dist/results" / slug(p) / "index.html").read_text()
             self.assertIn("Quarterly spending history", page)

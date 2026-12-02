@@ -1,0 +1,295 @@
+{
+  "edition": 2025,
+  "published": "2026-03-24",
+  "report": "https://www.ethicscanada.ca/documents/EN/Sponsored_travel/2025_Sponsored_Travel_List_e.pdf",
+  "categories": [
+    "Gifts",
+    "Transportation",
+    "Accommodation",
+    "Other"
+  ],
+  "trips": [
+    {
+      "member": "John Brassard",
+      "destination": "Prague, Czech Republic",
+      "sponsor": "Czech Republic Ministry of Foreign Affairs",
+      "start": "2025-07-14",
+      "end": "2025-07-15",
+      "benefits": [
+        null,
+        192900,
+        40600,
+        3000
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=842EE406-7974-F011-819A-001DD8B72449"
+    },
+    {
+      "member": "Alexis Brunelle-Duceppe",
+      "destination": "Munich, Germany",
+      "sponsor": "World Uyghur Congress (WUC)",
+      "start": "2025-05-21",
+      "end": "2025-05-24",
+      "benefits": [
+        null,
+        150000,
+        null,
+        null
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=A5B34D53-D693-F011-819C-001DD8B72449"
+    },
+    {
+      "member": "Michael Coteau",
+      "destination": "Mexico City, Mexico",
+      "sponsor": "Panamerican Congress",
+      "start": "2025-08-01",
+      "end": "2025-08-03",
+      "benefits": [
+        244008,
+        37246,
+        87253,
+        null
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=6CA72570-039F-F011-819D-001DD8B72449"
+    },
+    {
+      "member": "Don Davies",
+      "destination": "Mexico City, Mexico",
+      "sponsor": "Panamerican Congress",
+      "start": "2025-07-31",
+      "end": "2025-08-04",
+      "benefits": [
+        3079,
+        153836,
+        37408,
+        80064
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=52466CF7-CB93-F011-819C-001DD8B72449"
+    },
+    {
+      "member": "Nathaniel Erskine-Smith",
+      "destination": "Mexico City, Mexico",
+      "sponsor": "Panamerican Exchange Inc.",
+      "start": "2025-07-31",
+      "end": "2025-08-04",
+      "benefits": [
+        null,
+        145000,
+        37500,
+        83500
+      ],
+      "page": 3
+    },
+    {
+      "member": "Jenny Kwan",
+      "destination": "Amman, Jordan",
+      "sponsor": "The Canadian-Muslim Vote",
+      "start": "2025-12-13",
+      "end": "2025-12-20",
+      "benefits": [
+        null,
+        387313,
+        103961,
+        8620
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=91AA933F-6016-F111-81A4-001DD8B72449"
+    },
+    {
+      "member": "Leslyn Lewis",
+      "destination": "London, United Kingdom",
+      "sponsor": "Alliance for Responsible Citizenship (ARC)",
+      "start": "2025-02-15",
+      "end": "2025-02-21",
+      "benefits": [
+        null,
+        515085,
+        null,
+        null
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=7EE65259-222F-F011-8195-001DD8B72449"
+    },
+    {
+      "member": "Costas Menegakis",
+      "destination": "Athens, Greece",
+      "sponsor": "World Hellenic Inter-Parliamentary Association",
+      "start": "2025-07-21",
+      "end": "2025-07-25",
+      "benefits": [
+        null,
+        280000,
+        172000,
+        null
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=3D4DF083-AE98-F011-819D-001DD8B72449"
+    },
+    {
+      "member": "Aslam Rana",
+      "destination": "Petra and Amman, Jordan",
+      "sponsor": "The Canadian-Muslim Vote",
+      "start": "2025-12-13",
+      "end": "2025-12-20",
+      "benefits": [
+        null,
+        287301,
+        103961,
+        18806
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=ED29F4DD-8787-F111-81AB-001DD8B72449"
+    },
+    {
+      "member": "Gurbrux Saini",
+      "destination": "Jordan / West Bank",
+      "sponsor": "The Canadian-Muslim Vote",
+      "start": "2025-12-13",
+      "end": "2025-12-20",
+      "benefits": [
+        null,
+        371010,
+        103961,
+        8620
+      ],
+      "page": 3,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=97299054-2214-F111-81A3-001DD8B72449"
+    },
+    {
+      "member": "Judy Sgro",
+      "destination": "Paris, France",
+      "sponsor": "Iran Democratic Association",
+      "start": "2025-05-15",
+      "end": "2025-05-18",
+      "benefits": [
+        null,
+        206813,
+        45000,
+        null
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=93C99734-5541-F011-8196-001DD8B72449"
+    },
+    {
+      "member": "Sonia Sidhu",
+      "destination": "Malta",
+      "sponsor": "Parliamentarians for Diabetes Global Network",
+      "start": "2025-11-12",
+      "end": "2025-11-16",
+      "benefits": [
+        null,
+        466514,
+        83200,
+        51520
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=5C5E7769-92EC-F011-81A0-001DD8B72449"
+    },
+    {
+      "member": "Kevin Vuong",
+      "destination": "Israel",
+      "sponsor": "Exigent Foundation",
+      "start": "2025-01-17",
+      "end": "2025-01-24",
+      "benefits": [
+        null,
+        236357,
+        186279,
+        351697
+      ],
+      "page": 4
+    },
+    {
+      "member": "Kevin Vuong",
+      "destination": "Jamaica",
+      "sponsor": "Parliamentary Network for the World Bank and International Monetary Fund",
+      "start": "2025-02-02",
+      "end": "2025-02-06",
+      "benefits": [
+        null,
+        20000,
+        101883,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "member": "Salma Zahid",
+      "destination": "Mexico City, Mexico",
+      "sponsor": "Panamerican Congress",
+      "start": "2025-07-25",
+      "end": "2025-08-04",
+      "benefits": [
+        null,
+        177440,
+        37214,
+        82711
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=63589D27-6D99-F011-819D-001DD8B72449"
+    },
+    {
+      "member": "Salma Zahid",
+      "destination": "Dhaka and Cox's Bazar, Bangladesh",
+      "sponsor": "Human Concern International",
+      "start": "2025-11-08",
+      "end": "2025-11-15",
+      "benefits": [
+        null,
+        428894,
+        141449,
+        3495
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=1D45CE8D-75F5-F011-81A1-001DD8B72449"
+    },
+    {
+      "member": "Sameer Zuberi",
+      "destination": "Palermo, Italy",
+      "sponsor": "Concordia Forum",
+      "start": "2025-11-08",
+      "end": "2025-11-09",
+      "benefits": [
+        null,
+        264838,
+        39182,
+        null
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=CE036095-26F2-F011-81A0-001DD8B72449"
+    },
+    {
+      "member": "Sameer Zuberi",
+      "destination": "Dhaka and Cox's Bazar, Bangladesh",
+      "sponsor": "Human Concern International",
+      "start": "2025-11-09",
+      "end": "2025-11-15",
+      "benefits": [
+        null,
+        434161,
+        94959,
+        6189
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=9FB1184E-46F2-F011-81A0-001DD8B72449"
+    },
+    {
+      "member": "Sameer Zuberi",
+      "destination": "Amman, Jordan",
+      "sponsor": "The Canadian-Muslim Vote",
+      "start": "2025-12-13",
+      "end": "2025-12-20",
+      "benefits": [
+        null,
+        503622,
+        207922,
+        44788
+      ],
+      "page": 4,
+      "declaration": "https://www.ethicscanada.ca/en/public-registry/Details?declarationId=ECB5EE8D-9411-F111-81A2-001DD8B72449"
+    }
+  ]
+}

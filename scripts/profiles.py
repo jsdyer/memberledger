@@ -100,6 +100,7 @@ def cards(pages, prefix):
 def directory(pages):
     return (
         '<p>Each profile includes the full published series for that member and riding. For any other constituency or member in the source, <a href="../">search all quarterly reports</a>.</p>'
+        + '<p><a href="sponsored-travel-2025/">2025 sponsored travel disclosures</a></p>'
         + cards(pages, "")
     )
 
@@ -114,6 +115,7 @@ def homepage(data, config, pages):
 <section class="panel" id="selection"><h2 id="selected">{escape(heading(default))}</h2><p id="summary">{escape(intro(default,history))}</p><p><strong class="metric" id="metric">{money(sum(v))}</strong><br><span id="metric-label">Reported for {p["label"]}</span></p>
 <div id="compare" hidden><h3>Compare two quarters</h3><div class="fields"><label>Earlier or reference quarter<select id="from"></select></label><label>Comparison quarter<select id="to"></select></label></div><p id="delta" role="status"></p><div id="comparison-table"></div></div>
 <details><summary>Quarterly history and House source links</summary><div id="history">{table(history,data["categories"])}</div></details></section>
+<section><h2>Who sponsored an MP’s trip?</h2><p><a href="results/sponsored-travel-2025/">Explore 2025 sponsored travel</a> by member, destination and sponsor. The Ethics Commissioner publishes this annual series separately from the quarterly House expense reports.</p></section>
 {explain()}<section><h2>Published member profiles</h2>{cards(pages,'results/')}<p><a href="results/">Browse expense profiles</a></p></section>
 <p class="context">Source coverage runs from {data["reports"][0]["start"]} through {data["reports"][-1]["end"]}. Search text stays in your browser. Sharing a view includes your selected member, riding and quarters.</p>"""
 

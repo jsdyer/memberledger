@@ -7,6 +7,7 @@ import shutil
 import tempfile
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
+from travel import travel_page
 from profiles import directory, homepage, make_pages, schema
 from search_metadata import add_search_metadata
 
@@ -89,6 +90,9 @@ def build(root=ROOT):
             directory(pages),
             "../",
         )
+        travel = json.loads((web / "data/sponsored-travel-2025.json").read_text())
+        render("results/sponsored-travel-2025/", "Canadian MPs’ sponsored travel in 2025",
+               "Explore the sponsors, destinations and reported benefits for every trip in the 2025 annual disclosure.", travel_page(travel), "../../")
         for p in pages:
             render(
                 "results/" + p["slug"] + "/",
