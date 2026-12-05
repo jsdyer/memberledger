@@ -296,3 +296,32 @@ details > p {
 
 #trips td, #trips th { vertical-align: top; }
 #trips tr[hidden], #travel-control[hidden] { display: none; }
+
+/* House green and brass distinguish navigation to a separate parliamentary record. */
+#votes {
+  background: #123d35;
+  color: #f5faf4;
+  border-inline-start: .35rem solid #d9ad4f;
+  border-radius: .25rem;
+  padding: .85rem 1.1rem;
+}
+#votes a {
+  display: inline-block;
+  color: #ffdb87;
+  font-weight: 750;
+  font-size: 1.08rem;
+}
+#votes a:focus-visible { outline-color: #ffdb87; }
+#votes p { margin: .35rem 0 0; font-size: .94rem; }
+.examples a {
+  padding: .55rem .8rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+}
+.examples a:hover { background: #fff0c9; }
+form label, .fields label { min-width: 0; }
+form select, .fields select { width: 100%; }
+
+.examples { align-items: center; }
+#selection { scroll-margin-top: .75rem; }

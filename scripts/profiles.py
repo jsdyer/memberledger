@@ -62,6 +62,13 @@ def intro(pair, hist):
     return f'{pair[0]} in {pair[1]} has {len(hist)} published quarters in this expense history. The four categories total {money(sum(v))} for {p["label"]}, ending {p["end"]}.'
 
 
+def voting(pair):
+    return (
+        f'<aside id="votes" aria-label="House votes" data-name="{escape(pair[0])}" data-riding="{escape(pair[1])}">'
+        '<a href="https://coolcode.ca/voterecord/">Search House votes by MP</a></aside>'
+    )
+
+
 def make_pages(data, config):
     histories = groups(data)
     for pair in map(tuple, config["examples"]):
@@ -71,11 +78,11 @@ def make_pages(data, config):
         desc = intro(pair, hist)
         note = config.get("profile_notes", {}).get(slug(pair))
         reading = (
-            f'<p>Field note · <a href="{escape(note["url"], quote=True)}">{escape(note["label"])}</a></p>'
+            f'<p>Further reading · <a href="{escape(note["url"], quote=True)}">{escape(note["label"])}</a></p>'
             if note
             else ""
         )
-        body = f'<p><a href="{link(pair,"../../")}">Compare any two reported quarters for {escape(pair[0])}</a></p>{reading}<section class="panel"><h2>Quarterly spending history</h2>{table(hist,data["categories"])}</section>{explain()}'
+        body = f'<p><a href="{link(pair,"../../")}">Compare any two reported quarters for {escape(pair[0])}</a></p>{voting(pair)}{reading}<script type="module" src="../../votes.mjs"></script><section class="panel"><h2>Quarterly spending history</h2>{table(hist,data["categories"])}</section>{explain()}'
         yield dict(
             slug=slug(pair),
             title=f"{pair[0]} expenses in {pair[1]}",
@@ -110,10 +117,15 @@ def homepage(data, config, pages):
     default = tuple(config["default"])
     history = hist[default]
     p, _, v = history[0]
+    examples = "".join(
+        f'<a href="{link(pair)}" title="{escape(pair[1])}">{escape(pair[0])}</a>'
+        for pair in config["examples"][:3]
+    )
     return f"""<form id="search"><label>Find an MP or constituency<input type="search" id="query" placeholder="e.g. Halifax or Edmonton" autocomplete="off"></label><label>Member and riding<select id="member" required><option>{escape(heading(default))}</option></select></label><button type="submit">Show history</button></form>
+<nav class="examples" aria-label="Try an MP"><strong>Try an MP</strong>{examples}</nav>
 <p id="status" role="status">Search {len(hist):,} member and riding combinations across {len(data["reports"])} published quarters. Choose a result to view its history.</p>
-<section class="panel" id="selection"><h2 id="selected">{escape(heading(default))}</h2><p id="summary">{escape(intro(default,history))}</p><p><strong class="metric" id="metric">{money(sum(v))}</strong><br><span id="metric-label">Reported for {p["label"]}</span></p>
-<div id="compare" hidden><h3>Compare two quarters</h3><div class="fields"><label>Earlier or reference quarter<select id="from"></select></label><label>Comparison quarter<select id="to"></select></label></div><p id="delta" role="status"></p><div id="comparison-table"></div></div>
+<section class="panel" id="selection"><h2 id="selected" tabindex="-1">{escape(heading(default))}</h2><aside id="votes" aria-label="House votes"><a href="https://coolcode.ca/voterecord/">Search House votes by MP</a></aside><p><a href="#search">Choose another MP</a></p><p id="summary">{escape(intro(default,history))}</p><p><strong class="metric" id="metric">{money(sum(v))}</strong><br><span id="metric-label">Reported for {p["label"]}</span></p>
+<div id="compare" hidden><h3>Compare two quarters</h3><div class="fields"><label>Earlier or reference quarter<select id="from"></select></label><label>Comparison quarter<select id="to"></select></label></div><p id="dates"></p><p id="delta" role="status"></p><div id="comparison-table"></div></div>
 <details><summary>Quarterly history and House source links</summary><div id="history">{table(history,data["categories"])}</div></details></section>
 <section><h2>Who sponsored an MP’s trip?</h2><p><a href="results/sponsored-travel-2025/">Explore 2025 sponsored travel</a> by member, destination and sponsor. The Ethics Commissioner publishes this annual series separately from the quarterly House expense reports.</p></section>
 {explain()}<section><h2>Published member profiles</h2>{cards(pages,'results/')}<p><a href="results/">Browse expense profiles</a></p></section>

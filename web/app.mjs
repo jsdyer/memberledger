@@ -1,4 +1,5 @@
-import { keyFor, indexReports, matches, money, total } from "./model.mjs";
+import { showVotes } from "./votes.mjs";
+import { findEntry, keyFor, indexReports, matches, money, total } from "./model.mjs";
 const el = (id) => document.getElementById(id);
 function node(tag, text) {
   const n = document.createElement(tag);
@@ -49,8 +50,8 @@ async function start() {
   );
   const url = new URL(location.href),
     params = url.searchParams;
-  let current =
-    entries.get(keyFor(params.get("name"), params.get("riding"))) ||
+  const requested = params.has("name") || params.has("riding");
+  let current = requested ? findEntry(entries, params.get("name"), params.get("riding")) :
     entries.get(keyFor(...config.default)) ||
     names[0];
   function populate() {
@@ -58,7 +59,7 @@ async function start() {
     el("member").replaceChildren(
       ...candidates.map((e) => new Option(e.name + " · " + e.riding, e.key)),
     );
-    if (candidates.some((e) => e.key === current.key))
+    if (current && candidates.some((e) => e.key === current.key))
       el("member").value = current.key;
     el("search").querySelector("button").disabled = !candidates.length;
     el("status").textContent = candidates.length
@@ -69,6 +70,7 @@ async function start() {
   function share() {
     const u = new URL(location.href);
     u.search = "";
+    u.hash = "";
     for (const [k, v] of Object.entries({
       name: current.name,
       riding: current.riding,
@@ -84,6 +86,8 @@ async function start() {
     const a = find("from"),
       b = find("to"),
       difference = total(b.cents) - total(a.cents);
+    el("dates").textContent = [a,b].map(({report:r}) =>
+      r.label + " covers " + r.start + " to " + r.end).join(". ") + ".";
     el("delta").textContent =
       difference === 0
         ? "The two selected totals are equal."
@@ -108,6 +112,8 @@ async function start() {
     );
   }
   function show(from, to) {
+    el("selection").hidden = false;
+    showVotes(current.name, current.riding);
     const h = current.history,
       latest = h[0];
     el("selected").textContent = current.name + " · " + current.riding;
@@ -152,13 +158,27 @@ async function start() {
       ),
     );
   }
+  if (!current) {
+    el("selection").hidden = true;
+    el("query").value = params.get("name") || params.get("riding") || "";
+  }
   populate();
-  show(params.get("from"), params.get("to"));
+  function reveal() {
+    el("selected").focus({ preventScroll: true });
+    el("selection").scrollIntoView({ block: "start" });
+  }
+  if (current) {
+    show(params.get("from"), params.get("to"));
+    if (requested && !location.hash && window.scrollY === 0) reveal();
+  } else el("status").textContent =
+    "No unique expense history matched that name and riding. Try another published riding or a shorter name, then choose a result.";
   el("query").addEventListener("input", populate);
   el("search").addEventListener("submit", (event) => {
     event.preventDefault();
+    if (!entries.has(el("member").value)) return;
     current = entries.get(el("member").value);
     show();
+    reveal();
     share();
   });
   for (const id of ["from", "to"])

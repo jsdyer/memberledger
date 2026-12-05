@@ -11,6 +11,10 @@
       "Halifax West"
     ],
     [
+      "Tako Van Popta",
+      "Langley Township—Fraser Heights"
+    ],
+    [
       "Brendan Hanley",
       "Yukon"
     ],
@@ -37,6 +41,10 @@
   ],
   "related": [
     [
+      "Vote Record · House votes by MP",
+      "https://coolcode.ca/voterecord/"
+    ],
+    [
       "Civic Lookup",
       "https://coolcode.ca/civiclookup/"
     ],
@@ -59,6 +67,10 @@
     "lena-metlege-diab-halifax-west": {
       "label": "How to read Halifax West’s April–June 2025 and 2026 MP expenses",
       "url": "https://coolcode.ca/field-notes/reading-halifax-west-mp-expenses/"
+    },
+    "tako-van-popta-langley-township-fraser-heights": {
+      "label": "Read Tako Van Popta’s voting profile",
+      "url": "https://coolcode.ca/voterecord/results/tako-van-popta-votes/"
     }
   }
 }

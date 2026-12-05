@@ -1,13 +1,16 @@
 {
   "id": "memberledger",
   "title": "Member Ledger",
-  "description": "Compare quarterly House of Commons expenses by MP and riding, or look up sponsors and disclosed benefits for MPs’ 2025 travel.",
+  "description": "Compare quarterly expenses by MP and riding, follow an MP’s recorded House votes, or look up sponsors and disclosed benefits for 2025 travel.",
   "category": "explorers",
   "tags": [
     "Canada",
     "Parliament",
     "expenses",
-    "MPs"
+    "MPs",
+    "House votes",
+    "ridings",
+    "sponsored travel"
   ],
   "icon": "landmark",
   "url": "/memberledger/",

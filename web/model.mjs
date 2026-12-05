@@ -29,3 +29,26 @@ export function matches(entry, query) {
     .split(" ")
     .every((word) => text.includes(word));
 }
+
+// House expense labels can differ typographically from the recorded divisions.
+// Two published people can share a name. Never resolve on name alone.
+export function samePair(name, riding, otherName, otherRiding) {
+  return !!norm(name) && !!norm(riding) &&
+    norm(name) === norm(otherName) && norm(riding) === norm(otherRiding);
+}
+export function findEntry(entries, name, riding) {
+  if (!name || !riding) return null;
+  const exact = entries.get(keyFor(name, riding));
+  if (exact) return exact;
+  const candidates = [...entries.values()].filter(e =>
+    samePair(name, riding, e.name, e.riding));
+  return candidates.length === 1 ? candidates[0] : null;
+}
+export function voteMember(profiles, name, riding) {
+  if (norm(name) === "vacant") return null;
+  const ids = new Set(profiles
+    .filter(([, n, r]) => samePair(name, riding, n, r))
+    .map(([id]) => id));
+  const [id] = ids;
+  return ids.size === 1 && Number.isSafeInteger(id) && id > 0 ? id : null;
+}
